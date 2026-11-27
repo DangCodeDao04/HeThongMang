@@ -1,0 +1,28 @@
+{
+  "name": "netwatch-local",
+  "version": "1.0.32",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "vite build && node scripts/build-server.mjs",
+    "start": "node dist/server.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@xyflow/react": "12.12.1",
+    "better-sqlite3": "11.10.0",
+    "lucide-react": "1.31.0",
+    "net-snmp": "3.29.2",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "recharts": "3.8.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}
